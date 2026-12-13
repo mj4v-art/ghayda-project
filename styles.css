@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* الألوان في مكان واحد */
+:root {
+    --bg: #fdf4ff;
+    --card: #ffffff;
+    --text: #2b1b3d;
+    --muted: #6b5a80;
+    --line: #f0d9ff;
+    --p: #a855f7;
+    --k: #ec4899;
+    --c: #06b6d4;
+    --o: #fb923c;
+}
+
+/* الوضع الداكن تلقائياً حسب الجهاز */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #150d28;
+        --card: #261845;
+        --text: #f5ecff;
+        --muted: #c4b0e0;
+        --line: #44306b;
+    }
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+}
+
+/* الخط البكسلي للعناوين الصغيرة */
+.px {
+    font-family: 'Press Start 2P', monospace;
+    line-height: 1.5;
+}
+
+/* الشريط الثابت فوق */
+.top {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--bg);
+    padding: 10px 16px;
+    border-bottom: 2px solid var(--line);
+}
+
+.lbl {
+    max-width: 780px;
+    margin: 0 auto 6px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.62rem;
+    color: var(--muted);
+}
+
+.bar {
+    height: 14px;
+    max-width: 780px;
+    margin: 0 auto;
+    background: var(--line);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, var(--p), var(--k), var(--o));
+    transition: width 0.5s;
+}
+
+main {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 22px 16px 30px;
+}
+
+/* كل الشاشات مخفية، والنشطة (on) بس تظهر */
+.screen { display: none; }
+.screen.on { display: block; animation: in 0.45s; }
+
+@keyframes in {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: none; }
+}
+
+/* شاشة البداية */
+.start { text-align: center; padding: 30px 0; }
+
+.start h1 {
+    font-size: clamp(1.15rem, 5.5vw, 1.9rem);
+    background: linear-gradient(90deg, var(--p), var(--k), var(--o));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin: 18px 0 10px;
+}
+
+.start p { color: var(--muted); margin: 4px 0; }
+
+.pad { animation: float 2.4s ease-in-out infinite; }
+
+@keyframes float {
+    50% { transform: translateY(-10px); }
+}
+
+/* الأزرار */
+.btn {
+    display: inline-block;
+    margin: 18px 6px 0 0;
+    padding: 13px 24px;
+    border: 0;
+    border-radius: 14px;
+    font: 700 0.95rem 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, var(--p), var(--k));
+    box-shadow: 0 5px 0 rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2);
+}
+
+.btn.ghost {
+    background: var(--card);
+    color: var(--text);
+    border: 2px solid var(--line);
+    box-shadow: none;
+}
+
+/* البطاقات: --a هو لون المرحلة */
+.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 8px solid var(--a);
+    border-radius: 24px;
+    padding: 22px;
+    box-shadow: 0 8px 26px rgba(168, 85, 247, 0.16);
+}
+
+.l1 { --a: var(--p); }
+.l2 { --a: var(--k); }
+.l3 { --a: var(--c); }
+
+.lv { font-size: 0.65rem; color: var(--a); margin-bottom: 8px; }
+.card h2 { margin-bottom: 12px; font-size: 1.25rem; }
+
+/* اللوحات الصغيرة (البروفايل، المهارات...) */
+.panel {
+    margin-top: 16px;
+    background: var(--bg);
+    border: 2px dashed var(--a);
+    border-radius: 18px;
+    padding: 14px 16px;
+}
+
+.panel h3 { margin-bottom: 10px; font-size: 0.62rem; color: var(--a); }
+.panel .small { margin-top: 10px; font-size: 0.85rem; }
+.bossTitle { color: #ef4444 !important; }
+
+/* الشرائح الملونة */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.chip {
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: var(--a);
+    color: white;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.chip.bad { background: #ef4444; }
+
+/* مؤشرات المهارات */
+.sk { margin: 8px 0; }
+.sk span { font-size: 0.82rem; font-weight: 600; }
+
+.sk div {
+    height: 12px;
+    background: var(--line);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 3px;
+}
+
+.sk i {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: var(--a);
+    transition: width 1s 0.2s;
+}
+
+/* أزرار التنقل */
+.nav {
+    display: none;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* شاشة النهاية */
+.end { text-align: center; padding: 26px 0; }
+.end h2 { font-size: 1.1rem; color: var(--k); margin-bottom: 12px; }
+.stars { font-size: 2rem; letter-spacing: 6px; margin-bottom: 12px; }

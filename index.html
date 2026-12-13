@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Press+Start+2P&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <title>Career Quest</title>
+</head>
+<body>
+
+    <!-- الشريط الثابت فوق: اسم المرحلة + النقاط + شريط التقدم -->
+    <div class="top">
+        <div class="lbl px"><span id="lv">START</span><span id="xp">0 XP</span></div>
+        <div class="bar"><div class="fill" id="fill"></div></div>
+    </div>
+
+    <main>
+
+        <!-- شاشة البداية -->
+        <section class="screen start on">
+            <svg class="pad" width="130" height="86" viewBox="0 0 96 64">
+                <rect x="4" y="10" width="88" height="46" rx="23" fill="#a855f7"/>
+                <rect x="20" y="25" width="22" height="7" rx="3" fill="#fff"/>
+                <rect x="27.5" y="17.5" width="7" height="22" rx="3" fill="#fff"/>
+                <circle cx="66" cy="22" r="5" fill="#ec4899"/>
+                <circle cx="78" cy="32" r="5" fill="#06b6d4"/>
+                <circle cx="66" cy="42" r="5" fill="#fb923c"/>
+                <circle cx="54" cy="32" r="5" fill="#84cc16"/>
+            </svg>
+            <h1 class="px">CAREER QUEST</h1>
+            <p><b>English in the Workplace</b> · Project</p>
+            <p>Prepared by: <b>GHAYDA MOHAMMED</b></p>
+            <p>3 levels · 15 marks · 1 future game programmer</p>
+            <button class="btn px" id="startBtn">PRESS START</button>
+        </section>
+
+        <!-- المرحلة 1 -->
+        <section class="screen card l1">
+            <p class="lv px">LEVEL 1 · 5 MARKS</p>
+            <h2>Your Dream Job</h2>
+            <p>My dream job is to become a game programmer. I am passionate about this career because I love realistic video games, especially Red Dead Redemption 2. I am always amazed by its stunning graphics and fine details, such as the clouds, trees, and storms, and these details make me wonder how developers create such realistic worlds. I want to try building them myself. I am currently studying programming and computer science. In middle school, I created a simple Pac-Man game using Scratch, and now I know C++, and I have some knowledge of Java, C#, and Python. To succeed in this job, I need strong programming skills, problem-solving ability, attention to detail, and good communication. As a game programmer, I expect to write code for game mechanics, fix bugs, test new features, and collaborate with designers and artists. I am also interested in working as a programmer for a realistic roleplay server such as Mystery Town, a FiveM server based on GTA, where I can help create an immersive daily-life experience for players. After graduation, I am thinking about continuing my studies in computer engineering because I enjoy taking things apart, building them, and fixing them. I also plan to learn software engineering on my own at home, build a portfolio of projects, and apply for internships at game studios.</p>
+
+            <div class="panel">
+                <h3 class="px">PLAYER PROFILE</h3>
+                <div class="chips">
+                    <span class="chip">C++</span>
+                    <span class="chip">Java</span>
+                    <span class="chip">C#</span>
+                    <span class="chip">Python</span>
+                    <span class="chip">Scratch</span>
+                </div>
+                <p class="small">Major: Programming &amp; Computer Science · Favorite game: Red Dead Redemption 2</p>
+            </div>
+        </section>
+
+        <!-- المرحلة 2 -->
+        <section class="screen card l2">
+            <p class="lv px">LEVEL 2 · 5 MARKS</p>
+            <h2>Essential Business Skills</h2>
+            <p>Employees need several essential skills to succeed in the workplace, and I believe problem-solving is one of the most important. Every job involves challenges, and employees who can analyze a problem and find a practical solution save time and money for their company. Communication is also vital because clear messages prevent misunderstandings and build trust with colleagues and clients. Teamwork is another key skill, since most companies depend on groups of people sharing ideas and responsibilities. Personally, I prefer working independently because I feel I perform better and stay more focused. In group projects, I often take responsibility for checking everyone’s work, because I care about quality and the final grade is shared. This experience taught me that I need to improve my teamwork by trusting others and dividing tasks clearly. In addition, time management and handling pressure are important, and I am confident that I can work under pressure as long as the final result is excellent and something I am proud of.</p>
+
+            <div class="panel">
+                <h3 class="px">SKILL STATS</h3>
+                <div class="sk"><span>Problem-solving</span><div><i data-w="92"></i></div></div>
+                <div class="sk"><span>Attention to detail</span><div><i data-w="95"></i></div></div>
+                <div class="sk"><span>Working under pressure</span><div><i data-w="85"></i></div></div>
+                <div class="sk"><span>Teamwork (leveling up!)</span><div><i data-w="55"></i></div></div>
+            </div>
+        </section>
+
+        <!-- المرحلة 3 -->
+        <section class="screen card l3">
+            <p class="lv px">LEVEL 3 · 5 MARKS</p>
+            <h2>Technology in the Workplace</h2>
+            <p>Modern technology has greatly changed the workplace. Its main advantages are saving time, reducing costs, and improving accuracy. Tools such as email, Microsoft Teams, and cloud storage like Google Drive help employees communicate and share files easily, even from different locations. Artificial intelligence has also made many tasks easier, including programming. However, technology has disadvantages. Relying too much on AI can limit creativity, because people may stop thinking for themselves and depend on it immediately. In my opinion, technology should support employees rather than replace their thinking. Other disadvantages include distractions and cybersecurity risks. Businesses can use technology wisely by training employees, protecting company data, and encouraging workers to use digital tools as helpers, not as substitutes for creativity. In this way, technology can improve both productivity and communication.</p>
+
+            <div class="panel">
+                <h3 class="px">POWER-UPS</h3>
+                <div class="chips">
+                    <span class="chip">Email</span>
+                    <span class="chip">Microsoft Teams</span>
+                    <span class="chip">Google Drive</span>
+                    <span class="chip">AI tools</span>
+                </div>
+            </div>
+            <div class="panel">
+                <h3 class="px bossTitle">BOSSES TO BEAT</h3>
+                <div class="chips">
+                    <span class="chip bad">Too much AI dependence</span>
+                    <span class="chip bad">Distractions</span>
+                    <span class="chip bad">Cyber risks</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- شاشة النهاية -->
+        <section class="screen end">
+            <div class="stars">⭐⭐⭐</div>
+            <h2 class="px">QUEST COMPLETE!</h2>
+            <p>You finished all 3 levels and earned <b>15 XP</b>.<br>Thank you for reading my project.</p>
+            <button class="btn ghost" id="againBtn">Play again</button>
+        </section>
+
+        <!-- أزرار التنقل (تظهر في المراحل بس) -->
+        <div class="nav" id="nav">
+            <button class="btn ghost" id="backBtn">← Back</button>
+            <button class="btn" id="nextBtn">Next level →</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
